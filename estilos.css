@@ -1,0 +1,66 @@
+/* Estilos Globales L8 */
+body {
+    background-color: #0d0d0d;
+    color: #f0f0f0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 40px 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #e74c3c;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+}
+
+#gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.photo-card {
+    background: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.photo-card:hover {
+    transform: translateY(-10px);
+    border-color: #e74c3c; /* Resaltado rojo característico */
+    box-shadow: 0 8px 20px rgba(231, 76, 60, 0.2);
+}
+
+.image-wrapper {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background: #252525;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.photo-card img {
+    width: 80%; /* Ajuste para que el avatar respire */
+    height: 80%;
+}
+
+.info-content {
+    padding: 20px;
+}
+
+.info-content h3 {
+    color: #e74c3c;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.description {
+    color: #aaa;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
